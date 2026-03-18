@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/converse1.png",
+      "PackagePath": "staticwebassets/shoes/converse1.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/drmartens.png",
+      "PackagePath": "staticwebassets/shoes/drmartens.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/knitshoe.png",
+      "PackagePath": "staticwebassets/shoes/knitshoe.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/newbalance.jpg",
+      "PackagePath": "staticwebassets/shoes/newbalance.jpg"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/nike1.png",
+      "PackagePath": "staticwebassets/shoes/nike1.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/puma1.png",
+      "PackagePath": "staticwebassets/shoes/puma1.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/reebok1.png",
+      "PackagePath": "staticwebassets/shoes/reebok1.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/ultraboost1.png",
+      "PackagePath": "staticwebassets/shoes/ultraboost1.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/vans1.png",
+      "PackagePath": "staticwebassets/shoes/vans1.png"
+    },
+    {
+      "Id": "/Users/thana/RiderProjects/ShopApi/ShopApi/wwwroot/shoes/yeezyslides1.png",
+      "PackagePath": "staticwebassets/shoes/yeezyslides1.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.ShopApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.ShopApi.props",
+      "PackagePath": "build\\ShopApi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.ShopApi.props",
+      "PackagePath": "buildMultiTargeting\\ShopApi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.ShopApi.props",
+      "PackagePath": "buildTransitive\\ShopApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
